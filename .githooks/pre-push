@@ -1,0 +1,14 @@
+#!/bin/sh
+# Pushing to GitHub publishes to the live site within half a minute. Nothing is pushed unless the tests,
+# the type check and the build all pass. Switched on for this checkout with:
+#   git config core.hooksPath .githooks
+echo "Checking before publishing: tests, types, build…"
+LOG=$(mktemp)
+if ! npm run check --silent >"$LOG" 2>&1; then
+  tail -40 "$LOG"
+  echo ""
+  echo "Not pushed: the checks above did not pass. Nothing was published."
+  exit 1
+fi
+rm -f "$LOG"
+echo "Checks passed."

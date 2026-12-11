@@ -1,0 +1,12 @@
+node_modules/
+dist/
+data/
+data-backups/
+.env
+.env.*
+*.log
+.DS_Store
+*.zip
+
+.claude/settings.local.json
+SETUP-LINK.txt

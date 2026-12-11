@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#1A1A22"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </radialGradient>
+    <radialGradient id="dial" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#18181F"/>
+      <stop offset="100%" stop-color="#0C0C0F"/>
+    </radialGradient>
+    <linearGradient id="g0" gradientUnits="userSpaceOnUse" x1="256" y1="100" x2="391.1" y2="178">
+      <stop offset="0" stop-color="#ff5fa8"/>
+      <stop offset="1" stop-color="#ff9d4d"/>
+    </linearGradient>
+    <linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="391.1" y1="178" x2="391.1" y2="334">
+      <stop offset="0" stop-color="#ff9d4d"/>
+      <stop offset="1" stop-color="#ffd84d"/>
+    </linearGradient>
+    <linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="391.1" y1="334" x2="256" y2="412">
+      <stop offset="0" stop-color="#ffd84d"/>
+      <stop offset="1" stop-color="#4fdcb6"/>
+    </linearGradient>
+    <linearGradient id="g3" gradientUnits="userSpaceOnUse" x1="256" y1="412" x2="120.9" y2="334">
+      <stop offset="0" stop-color="#4fdcb6"/>
+      <stop offset="1" stop-color="#4a9dff"/>
+    </linearGradient>
+    <linearGradient id="g4" gradientUnits="userSpaceOnUse" x1="120.9" y1="334" x2="120.9" y2="178">
+      <stop offset="0" stop-color="#4a9dff"/>
+      <stop offset="1" stop-color="#9b7bff"/>
+    </linearGradient>
+    <linearGradient id="g5" gradientUnits="userSpaceOnUse" x1="120.9" y1="178" x2="256" y2="100">
+      <stop offset="0" stop-color="#9b7bff"/>
+      <stop offset="1" stop-color="#ff5fa8"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D8DEFF"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="sparkGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="126" fill="url(#dial)" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2"/>
+  <g filter="url(#glow)" opacity="0.68" fill="none" stroke-width="32" stroke-linecap="round">
+    <path d="M256 100 A156 156 0 0 1 391.1 178" stroke="url(#g0)"/>
+    <path d="M391.1 178 A156 156 0 0 1 391.1 334" stroke="url(#g1)"/>
+    <path d="M391.1 334 A156 156 0 0 1 256 412" stroke="url(#g2)"/>
+    <path d="M256 412 A156 156 0 0 1 120.9 334" stroke="url(#g3)"/>
+    <path d="M120.9 334 A156 156 0 0 1 120.9 178" stroke="url(#g4)"/>
+    <path d="M120.9 178 A156 156 0 0 1 256 100" stroke="url(#g5)"/>
+  </g>
+  <g fill="none" stroke-width="26" stroke-linecap="round">
+    <path d="M256 100 A156 156 0 0 1 391.1 178" stroke="url(#g0)"/>
+    <path d="M391.1 178 A156 156 0 0 1 391.1 334" stroke="url(#g1)"/>
+    <path d="M391.1 334 A156 156 0 0 1 256 412" stroke="url(#g2)"/>
+    <path d="M256 412 A156 156 0 0 1 120.9 334" stroke="url(#g3)"/>
+    <path d="M120.9 334 A156 156 0 0 1 120.9 178" stroke="url(#g4)"/>
+    <path d="M120.9 178 A156 156 0 0 1 256 100" stroke="url(#g5)"/>
+  </g>
+  <path d="M256 172 C263 226 286 249 340 256 C286 263 263 286 256 340 C249 286 226 263 172 256 C226 249 249 226 256 172 Z" fill="#FFFFFF" opacity="0.45" filter="url(#sparkGlow)"/>
+  <path d="M256 172 C263 226 286 249 340 256 C286 263 263 286 256 340 C249 286 226 263 172 256 C226 249 249 226 256 172 Z" fill="url(#spark)"/>
+</svg>
